@@ -1,0 +1,159 @@
+file,bytes,linked,why
+Arden/game/AI/src/actionplans.c,2748,no,.text: 3 of 698 words differ
+Arden/game/AI/src/agentcollision.c,4440,yes,
+Arden/game/AI/src/agentcombat.c,1800,yes,
+Arden/game/AI/src/agenthealth.c,1080,yes,
+Arden/game/AI/src/agentsurround.c,2232,no,.text: overlaps another file
+Arden/game/AI/src/agentutil.c,1756,no,.rodata: its place is not known
+Arden/game/AI/src/master.c,2720,no,1 functions are not in its object
+Arden/game/AI/src/master_combat.c,7168,yes,
+Arden/game/AI/src/master_patrol.c,1196,yes,
+Arden/game/AI/src/master_pursuit.c,1088,yes,
+Arden/game/AI/src/master_retreat.c,336,yes,
+Arden/game/AI/src/pathfinder.c,936,yes,
+Arden/game/AI/src/pathmanager.c,1624,no,.rodata: its place is not known
+Arden/game/AI/src/queue.c,596,no,.rodata: its place is not known
+Arden/game/AI/src/rule.c,292,no,.rodata: its place is not known
+Arden/game/AI/src/searchspace.c,3332,no,.text: 1 of 840 words differ
+Arden/game/AI/src/thug.c,5756,no,2 functions are not in its object
+Arden/game/AI/src/thug_combat.c,9884,yes,
+Arden/game/AI/src/thug_investigate.c,1388,yes,
+Arden/game/AI/src/thug_patrol.c,1784,yes,
+Arden/game/AI/src/thug_sentry.c,2184,yes,
+Arden/game/AI/src/thug_spawnedcombat.c,9652,yes,
+Arden/game/BCWorld/src/BCWorld.c,3364,no,.text: 3 of 841 words differ
+Arden/game/CollisionDetect/src/CollisionDetect.c,33876,no,3 functions are not in its object
+Arden/game/Cutscene/src/cutscenecamera.c,2628,no,1 functions are not in its object
+Arden/game/Cutscene/src/cutscenecontrol.c,2948,yes,
+Arden/game/Cutscene/src/cutscenedynobs.c,820,yes,
+Arden/game/Cutscene/src/cutscenehelper.c,1872,no,.rodata: its place is not known
+Arden/game/Cutscene/src/cutscenelighting.c,2648,no,.rodata: its place is not known
+Arden/game/Cutscene/src/cutsceneskins.c,1040,yes,
+Arden/game/Dbg/src/Dbg_draw.c,13364,yes,
+Arden/game/Dbg/src/Dbg_menu.c,996,yes,
+Arden/game/Dbg/src/Dbg_menu_ai.c,1440,yes,
+Arden/game/Dbg/src/Dbg_menu_cam.c,3136,yes,
+Arden/game/Dbg/src/Dbg_menu_cam_follow.c,3012,yes,
+Arden/game/Dbg/src/Dbg_menu_debug.c,1140,yes,
+Arden/game/Dbg/src/Dbg_menu_info.c,1728,yes,
+Arden/game/Dbg/src/Dbg_menu_info_geomcol.c,1828,yes,
+Arden/game/Dbg/src/Dbg_menu_main.c,1032,yes,
+Arden/game/Dbg/src/Dbg_menu_screenshot.c,252,yes,
+Arden/game/Dbg/src/Dbg_menu_skinviewer.c,1848,yes,
+Arden/game/Dbg/src/Dbg_menu_sound.c,800,yes,
+Arden/game/GameObj/src/Obj_InstanceManager.c,488,yes,
+Arden/game/GameObj/src/Obj_ObjectHandWeapon.c,1804,yes,
+Arden/game/GameObj/src/obj_camera.c,1576,yes,
+Arden/game/GameObj/src/obj_character.c,30776,no,4 functions are not in its object
+Arden/game/GameObj/src/obj_characterNPC.c,13184,no,1 functions are not in its object
+Arden/game/GameObj/src/obj_characterplayer.c,49356,no,2 functions are not in its object
+Arden/game/GameObj/src/obj_game.c,16920,no,.text: 1 of 4256 words differ
+Arden/game/GameObj/src/obj_helper.c,624,yes,
+Arden/game/GameObj/src/obj_light.c,8,yes,
+Arden/game/GameObj/src/obj_manager.c,7516,no,.bss: overlaps another file
+Arden/game/GameObj/src/obj_object.c,4404,no,.text: 2 of 1106 words differ
+Arden/game/GameObj/src/obj_oldcamera.c,228,yes,
+Arden/game/GameObj/src/obj_oldlight.c,276,yes,
+Arden/game/GameObj/src/obj_point.c,684,yes,
+Arden/game/GameObj/src/obj_rangedweapon.c,2856,yes,
+Arden/game/GameObj/src/obj_sceneObject.c,76,yes,
+Arden/game/GameObj/src/obj_sceneVolume.c,176,yes,
+Arden/game/GameObj/src/obj_scriptcamera.c,6224,no,.text: 1 of 1565 words differ
+Arden/game/GameObj/src/obj_spline.c,5068,yes,
+Arden/game/GameObj/src/obj_squad.c,2060,yes,
+Arden/game/GameObj/src/obj_volume.c,2316,no,.text: 1 of 580 words differ
+Arden/game/GamePlay/src/GamePlay_Embassy.c,820,yes,
+Arden/game/GamePlay/src/GamePlay_Player.c,72,yes,
+Arden/game/PORTALS/src/Portals.c,856,yes,
+Arden/game/PORTALS/src/Ptl_LinkedList.c,592,yes,
+Arden/game/PORTALS/src/Ptl_RTLighting.c,2816,yes,
+Arden/game/PORTALS/src/ps2_ptl_render.c,1668,yes,
+Arden/game/PORTALS/src/ptl_render.c,3364,yes,
+Arden/game/SFX/src/Sfx_Debris.c,3368,yes,
+Arden/game/SFX/src/Sfx_Fire.c,4368,no,1 functions are not in its object
+Arden/game/SFX/src/Sfx_Hair.c,4476,no,1 functions are not in its object
+Arden/game/SFX/src/ps2_sfx_coronas.c,4784,yes,
+Arden/game/SFX/src/ps2_sfx_fire.c,3168,yes,
+Arden/game/SFX/src/sfx.c,208,no,.text: 1 of 55 words differ
+Arden/game/SFX/src/sfx_Coronas.c,260,yes,
+Arden/game/camera/src/Cameras.c,5836,no,1 functions are not in its object
+Arden/game/camera/src/cam_box.c,4736,no,.text: 3 of 1186 words differ
+Arden/game/camera/src/cam_cutscene.c,56,yes,
+Arden/game/camera/src/cam_firstperson.c,2096,no,.rodata: its place is not known
+Arden/game/camera/src/cam_follow.c,12764,no,1 functions are not in its object
+Arden/game/camera/src/cam_free.c,1572,yes,
+Arden/game/camera/src/cam_global.c,2452,yes,
+Arden/game/camera/src/cam_point.c,1264,no,.rodata: its place is not known
+Arden/game/camera/src/cam_spline.c,3004,no,.rodata: its place is not known
+Arden/game/menu/src/hud.c,1128,no,1 functions are not in its object
+Arden/game/menu/src/hud_draw.c,3452,yes,
+Arden/game/menu/src/menu.c,11384,no,.text: 82 of 2858 words differ
+Arden/game/menu/src/menu_draw.c,7236,no,1 functions are not in its object
+Arden/game/menu/src/menu_fnt.c,1452,yes,
+Arden/game/menu/src/ps2_fadescr.c,36,yes,
+Arden/game/menu/src/ps2_legalscr.c,1528,yes,
+Arden/game/menu/src/ps2_menu.c,2388,yes,
+Arden/game/menu/src/ps2_menu_fnt.c,2468,yes,
+Arden/game/scriptvm/src/builtin.c,372,yes,
+Arden/game/scriptvm/src/natives.c,860,no,.data: 2 of 255 words differ
+Arden/game/scriptvm/src/scriptmanager.c,472,yes,
+Arden/game/scriptvm/src/scriptvm.c,460,yes,
+Arden/game/scriptvm/src/stackobj.c,184,yes,
+Arden/game/scriptvm/src/vmUtil.c,540,no,.rodata: its place is not known
+Arden/game/scriptvm/src/vmachine.c,8996,yes,
+Arden/game/scriptvm/src/vmtimer.c,348,yes,
+Arden/game/shell/src/jon_test.c,21380,no,1 functions are not in its object
+Arden/game/shell/src/main.c,460,no,.rodata: its place is not known; .text: 1 of 118 words differ
+Arden/game/shell/src/ps2_main.c,1060,no,.text: 1 of 269 words differ
+Core/game/Dynobanim/src/dynobanim.c,6332,no,.rodata: its place is not known
+Core/game/Mpeg/src/ldimage.c,1188,yes,
+Core/game/Mpeg/src/ps2_mpeg.c,2692,yes,
+Core/game/Stream/src/ps2_strm.c,1816,yes,
+Core/game/anim/src/anim.c,24140,no,1 functions are not in its object
+Core/game/anim/src/anim_animset.c,2200,no,3 functions are not in its object
+Core/game/anim/src/anim_moveSet.c,1428,no,.rodata: its place is not known
+Core/game/collision/src/Collision.c,35920,no,2 functions are not in its object
+Core/game/collision/src/gridcollision.c,3572,yes,
+Core/game/crunch/src/crunch.c,3564,yes,
+Core/game/err/src/ps2_err.c,300,yes,
+Core/game/inp/src/inp.c,1352,yes,
+Core/game/inp/src/ps2_inp.c,3204,yes,
+Core/game/maths/src/maths.c,592,yes,
+Core/game/maths/src/mathtrig.c,208,yes,
+Core/game/maths/src/qtn.c,144,yes,
+Core/game/maths/src/vecmat.c,12088,no,1 functions are not in its object
+Core/game/mc/src/jis.c,616,yes,
+Core/game/mc/src/ps2_mc.c,6800,yes,
+Core/game/mem/src/mem.c,2408,yes,
+Core/game/mem/src/ps2_mem.c,324,yes,
+Core/game/rdr2/src/ps2_rdr.c,996,yes,
+Core/game/rdr2/src/ps2_rdr_Transformation.c,3672,no,1 functions are not in its object
+Core/game/rdr2/src/ps2_rdr_alpha.c,772,yes,
+Core/game/rdr2/src/ps2_rdr_cull.c,956,yes,
+Core/game/rdr2/src/ps2_rdr_deferred.c,216,yes,
+Core/game/rdr2/src/ps2_rdr_dma.c,2552,yes,
+Core/game/rdr2/src/ps2_rdr_dsv.c,5976,no,.text: 4 of 1498 words differ
+Core/game/rdr2/src/ps2_rdr_font.c,1200,yes,
+Core/game/rdr2/src/ps2_rdr_fsaa.c,2836,yes,
+Core/game/rdr2/src/ps2_rdr_light.c,3004,yes,
+Core/game/rdr2/src/ps2_rdr_mem.c,144,yes,
+Core/game/rdr2/src/ps2_rdr_primbuffers.c,4200,yes,
+Core/game/rdr2/src/ps2_rdr_primshader.c,5304,no,.rodata: its place is not known
+Core/game/rdr2/src/ps2_rdr_shape.c,2348,no,.rodata: its place is not known
+Core/game/rdr2/src/ps2_rdr_skin.c,2392,no,.rodata: its place is not known
+Core/game/rdr2/src/ps2_rdr_sprite.c,1152,no,.rodata: its place is not known
+Core/game/rdr2/src/ps2_rdr_texture.c,1880,no,.rodata: its place is not known
+Core/game/rdr2/src/ps2_rdr_viewport.c,800,yes,
+Core/game/rdr2/src/ps2_rdr_vu0.c,988,yes,
+Core/game/rdr2/src/rdr_metrics.c,1992,yes,
+Core/game/res/src/ps2_res.c,1904,yes,
+Core/game/res/src/res.c,1372,yes,
+Core/game/snd/src/ps2_snd_EE_global.c,480,no,.rodata: its place is not known
+Core/game/snd/src/ps2_snd_EE_listener.c,16,no,.rodata: its place is not known
+Core/game/snd/src/ps2_snd_EE_main.c,4096,yes,
+Core/game/snd/src/ps2_snd_EE_source.c,1484,no,.rodata: its place is not known
+Core/game/snd/src/ps2_snd_EE_stream.c,804,no,.rodata: its place is not known
+Core/game/snd/src/snd.c,92,yes,
+Core/game/std/src/cons_xtoa.c,428,yes,
+Core/game/timer/src/ps2_timer.c,64,yes,
+Core/game/timer/src/timer.c,2312,no,4 functions are not in its object
