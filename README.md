@@ -1,4 +1,33 @@
-# Alias decompilation (Europe, prototype of 2002-11-05)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <img src="docs/readme/banner-light.svg" alt="Alias. Europe, prototype of 2002. An earlier identity. With the share of its functions and code matched so far." width="100%">
+</picture>
+
+<div align="center">
+
+*A byte-matching decompilation of Alias*<br>
+*(PlayStation 2, Europe): C that the original compiler turns back*<br>
+*into the game's own instructions, function by function.*
+
+</div>
+
+<div align="center">
+
+<sub>[status](docs/status.svg) &nbsp;·&nbsp; [what the code revealed](NOTES.md) &nbsp;·&nbsp; [which C gives which code](docs/idioms.md) &nbsp;·&nbsp; [the source rules](AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-how-it-works-dark.svg">
+  <img src="docs/readme/heading-how-it-works-light.svg" alt="How it works" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/how-it-works-dark.svg">
+  <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
+</picture>
 
 A byte-matching decompilation of **Alias** for the PlayStation 2, in the prototype of 5 November 2002, version 12.56 (`SLES_999.99`). Its executable still has the debug info, so types, names, source files and lines are the originals. It is C, and optimised.
 
@@ -8,16 +37,12 @@ NOTES.md says how the compiler was found, what the executable holds, which odd f
 
 There is no link step, and the game was never run from this source: functions are compared one by one, with their constants and variables.
 
-No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts and tables that stand in the code are here, because the source doesn't match without them. They belong to their owners.
-This is an unofficial project, not connected with the game's developer or publishers.
+<a id="setup"></a>
 
-## What counts
-
-1,775 functions, 588,508 bytes, in 158 C files: all of the game's own code. GCC's library, newlib and Sony's libraries are left out (NOTES.md, "What the executable holds").
-
-The compiler isn't exactly the one that made the game: 33 functions (31,288 bytes) have a division at a place where every compiler at hand puts one instruction elsewhere. Their source is written, too: it is in `notes/open/`, differs by nothing else, and doesn't count as matched (NOTES.md, "The division").
-
-## Setup
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-setup-dark.svg">
+  <img src="docs/readme/heading-setup-light.svg" alt="Setup" width="100%">
+</picture>
 
 1. Put the prototype's executable, `SLES_999.99`, in `orig/` (7,718,948 bytes). SHA-1: `98bdc324db5df23c2f3e73b55dc080e77fbc3afa`
 2. Get `ee-gcc2.95.3-114.tar.gz` and `ee-gcc2.9-991111a.tar.xz` from the release "compilers" of [decompme/compilers](https://github.com/decompme/compilers), unpack them into folders of their names under one folder in WSL, and enter it as "compilers" in `config/toolchain.json`, or set `HH_COMPILERS` in both Windows and WSL:
@@ -35,7 +60,12 @@ The compiler isn't exactly the one that made the game: 33 functions (31,288 byte
 
 You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
 
-## Working on a function
+<a id="working-on-a-function"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-working-dark.svg">
+  <img src="docs/readme/heading-working-light.svg" alt="Working on a function" width="100%">
+</picture>
 
 ```
 python tools/show.py Col_PtInOBB                # instructions with source lines, inlined functions, variables with registers
@@ -64,7 +94,29 @@ build/bin/rules                                 # check src/ against the source 
 
 A function counts as matched when its length and every instruction are identical, every address points at the same function, variable or constant as in the original, and it declares the same static variables. It must also pass the [match] rules (`rules`); until then it stands in `notes/open/`, not in `src/`.
 
-## Compiler
+<table>
+<tr>
+<td>
+<details>
+<summary><b>The progress map</b></summary>
+
+<img src="docs/status.svg" alt="Progress map" width="780">
+
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`.</sub>
+
+<!-- status:figures -->1,742 of 1,775 functions matched (98.14%), 557,220 of 588,508 bytes (94.68%).
+
+</details>
+<details>
+<summary><b>What counts</b></summary>
+
+1,775 functions, 588,508 bytes, in 158 C files: all of the game's own code. GCC's library, newlib and Sony's libraries are left out (NOTES.md, "What the executable holds").
+
+The compiler isn't exactly the one that made the game: 33 functions (31,288 bytes) have a division at a place where every compiler at hand puts one instruction elsewhere. Their source is written, too: it is in `notes/open/`, differs by nothing else, and doesn't count as matched (NOTES.md, "The division").
+
+</details>
+<details>
+<summary><b>Compiler</b></summary>
 
 | | |
 |---|---|
@@ -73,7 +125,9 @@ A function counts as matched when its length and every instruction are identical
 | Preprocessor | Sony's `2.9-ee-991111` |
 | Flags | `-O2 -g -G8 -ffast-math -fno-common` for all files, assembler `-g -G8` |
 
-## Layout
+</details>
+<details>
+<summary><b>Layout</b></summary>
 
 | Path | |
 |---|---|
@@ -90,12 +144,31 @@ A function counts as matched when its length and every instruction are identical
 | `NOTES.md` | what is known about the game and the compiler, and what is open |
 | `AGENTS.md` | the source rules |
 
-## Is the comparison to be trusted?
+</details>
+<details>
+<summary><b>Is the comparison to be trusted?</b></summary>
 
 `build/bin/mutate` plants a mistake in every matching function and compares again: of 1,246 it noticed 1,215, 25 didn't compile, and the other six give the same code. NOTES.md, "Tests of the tools", has more.
 
-The tools have tests of their own: `bash tools/selftest.sh FOLDER`, in WSL, where FOLDER is that of [Hard Hitter Tennis's decompilation](https://github.com/lemiur/hard-hitter-tennis-decomp). They need that game's executable in its `orig/`, and its compiler, `ee-gcc2.96`, beside this game's.
+The tools have tests of their own: `bash tools/selftest.sh FOLDER`, in WSL, where FOLDER is that of [Hard Hitter Tennis's decompilation](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp). They need that game's executable in its `orig/`, and its compiler, `ee-gcc2.96`, beside this game's.
 
-## Credits
+</details>
+<details>
+<summary><b>Credits</b></summary>
 
-The tools come from the earlier projects of the same series, Hard Hitter Tennis first. Much of the maths and of the intersection tests was found with the source of [XGRA](https://github.com/lemiur/xgra-prototype-decomp) and [XGIII](https://github.com/lemiur/xgiii-usa-decomp).
+The tools come from the earlier projects of the same series, Hard Hitter Tennis first. Much of the maths and of the intersection tests was found with the source of [XGRA](https://github.com/Byrgenwerth-Labs/xgra-prototype-decomp) and [XGIII](https://github.com/Byrgenwerth-Labs/xgiii-usa-decomp).
+
+</details>
+<details>
+<summary><b>Disclaimer</b></summary>
+
+No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts and tables that stand in the code are here, because the source doesn't match without them. They belong to their owners.
+This is an unofficial project, not connected with the game's developer or publishers.
+
+Rights holders who have a concern about this repository can write to the e-mail address on
+[the organization's GitHub profile](https://github.com/Byrgenwerth-Labs).
+
+</details>
+</td>
+</tr>
+</table>
