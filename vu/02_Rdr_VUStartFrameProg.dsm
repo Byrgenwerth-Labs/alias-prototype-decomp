@@ -1,0 +1,24 @@
+; VU1 frame prologue. Rdr_StartFrame in ps2_rdr.c queues Rdr_AddDmaCall on VIF1.
+; MSCAL 0 seeds VI14 with 0 and VI13 with 13, then FLUSH waits for completion. These are
+; likely the initial packet offsets used by the shape program.
+;
+; .vutext +0x04540..+0x04580  (64 bytes)
+; EE addresses are bytes. MPG and branch addresses count instruction pairs.
+; Inside MPG, _$name is the EE label and name is the VU branch target.
+
+Rdr_VUStartFrameProg:
+    DMAret 3
+    VIFNOP
+
+    ; .DVP.overlay..0x0.3664832459.37.0
+    MPG 0x000, 4
+    NOP                                       IADDIU VI14, VI00, 0
+    NOP                                       IADDIU VI13, VI00, 13
+    NOP[E]                                    NOP
+    NOP                                       NOP
+    .EndMPG
+    MSCAL 0
+    FLUSH
+    VIFNOP
+    VIFNOP
+    .EndDmaData
